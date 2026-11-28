@@ -1,6 +1,6 @@
 # YMH219-FaceRecognition
 
-Nesne Tabanlı Programlama (YMH 219) – OpenCV ile Yüz Algılama ve Tanıma
+Nesne Tabanlı Programlama (YMH 219) – OpenCV ile Yüz Algılama ve Tanıma.
 
 Windows Forms (C# / .NET 10) ve **OpenCvSharp** ile geliştirilmiş masaüstü uygulaması: kameradan veya görüntü dosyasından yüzleri bulur, dikdörtgenle işaretler ve kullanıcının oluşturduğu **küçük yerel örnek kümesi** üzerinde etiket + güven değeri gösterir
 
