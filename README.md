@@ -39,7 +39,7 @@ dotnet run
 3. **Modeli Eğit**'e basın.
 4. Artık algılanan yüzün üstünde **etiket** ve **güven %** görünür; sağdaki "Tanıma sonucu" kutusu da aynı bilgiyi listeler. Eşik değerinden uzak yüzler **Bilinmiyor** olarak işaretlenir.
 
-Örnek yüzler `Belgeler\YMH219-FaceRecognition\Dataset\<etiket>\` klasöründe saklanır (**Veri Klasörünü Aç** düğmesiyle açılır) ve GitHub'a **yüklenmez**. Uygulama yeniden açıldığında mevcut örneklerle model otomatik eğitilir.
+Örnek yüzler `Belgeler\YMH219-FaceRecognition\Dataset\<etiket>\` klasöründe saklanır (**Veri Klasörünü Aç** düğmesiyle açılır) ve GitHub'a **yüklenmez**. Uygulama yeniden açıldığında mevcut örneklerle model otomatik eğitilir
 
 ## Temel Özellikler
 
