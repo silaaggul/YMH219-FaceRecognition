@@ -37,7 +37,7 @@ dotnet run
 1. **Kamera Başlat** (veya **Görüntü Seç…**): yüzler dikdörtgenle işaretlenir.
 2. **Etiket / kişi adı** yazıp kamerada o kişi görünürken **Örnek Ekle**'ye basın. Her kişi için farklı açı ve ifadelerle 10–20 örnek ekleyin. **En az iki kişi (etiket)** gerekir; alternatif olarak kendi yüzünüzün iki farklı örnek kümesini (ör. "Ben-gözlüklü", "Ben-gözlüksüz") kullanabilirsiniz.
 3. **Modeli Eğit**'e basın.
-4. Artık algılanan yüzün üstünde **etiket** ve **güven %** görünür; sağdaki "Tanıma sonucu" kutusu da aynı bilgiyi listeler. Eşik değerinden uzak yüzler **Bilinmiyor** olarak işaretlenir.
+4. Artık algılanan yüzün üstünde **etiket** ve **güven %** görünür; sağdaki "Tanıma sonucu" kutusu da aynı bilgiyi listeler. Eşik değerinden uzak yüzler **Bilinmiyor** olarak işaretlenir
 
 Örnek yüzler `Belgeler\YMH219-FaceRecognition\Dataset\<etiket>\` klasöründe saklanır (**Veri Klasörünü Aç** düğmesiyle açılır) ve GitHub'a **yüklenmez**. Uygulama yeniden açıldığında mevcut örneklerle model otomatik eğitilir
 
