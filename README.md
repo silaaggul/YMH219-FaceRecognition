@@ -69,9 +69,14 @@ Services/
 
 ## Ekran Görüntüleri
 
-![Yüz algılama ve tanıma](docs/screenshots/01-yuz-tanima.png)
 
-![Örnek ekleme ve eğitim](docs/screenshots/02-ornek-ekleme.png)
+<img width="2380" height="1473" alt="Ekran Resmi 2026-11-28 23 05 23" src="https://github.com/user-attachments/assets/41373cf5-9547-43d7-8fe4-ca5938621690" />
+
+
+
+<img width="2459" height="1451" alt="Ekran Resmi 2026-11-28 23 05 36" src="https://github.com/user-attachments/assets/54db3b77-eb7a-4d59-84bf-dd4308eb0f4b" />
+
+
 
 ## Bilinen Sınırlamalar / Geliştirme Notları
 
@@ -83,5 +88,6 @@ Services/
 
 ## Öğrenci Bilgileri
 
-- **Ad Soyad:** ........................
-- **Öğrenci No:** ........................
+**Öğrenci:** Sıla Ağgül  
+**Öğrenci No:** 250541020  
+**Ders:** Nesne Tabanlı Programlama (YMH 219)
