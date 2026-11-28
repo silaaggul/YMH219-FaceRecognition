@@ -84,7 +84,7 @@ Services/
 - LBPH küçük veri kümeleri için basit bir yöntemdir; ışık, açı ve ifade değişimlerinden etkilenir. Doğruluk için her kişi için çeşitli örnekler eklenmelidir.
 - Haar Cascade yalnızca önden bakan yüzleri iyi algılar.
 - Haar Cascade dosyası OpenCV projesinden alınmıştır (OpenCV lisansına tabidir).
-- Olası geliştirmeler: algılanan yüzleri klasöre otomatik kaydetme, DNN tabanlı algılama/tanıma.
+- Olası geliştirmeler: algılanan yüzleri klasöre otomatik kaydetme, DNN tabanlı algılama/tanıma
 
 ## Öğrenci Bilgileri
 
