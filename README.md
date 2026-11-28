@@ -2,7 +2,7 @@
 
 Nesne Tabanlı Programlama (YMH 219) – OpenCV ile Yüz Algılama ve Tanıma
 
-Windows Forms (C# / .NET 10) ve **OpenCvSharp** ile geliştirilmiş masaüstü uygulaması: kameradan veya görüntü dosyasından yüzleri bulur, dikdörtgenle işaretler ve kullanıcının oluşturduğu **küçük yerel örnek kümesi** üzerinde etiket + güven değeri gösterir.
+Windows Forms (C# / .NET 10) ve **OpenCvSharp** ile geliştirilmiş masaüstü uygulaması: kameradan veya görüntü dosyasından yüzleri bulur, dikdörtgenle işaretler ve kullanıcının oluşturduğu **küçük yerel örnek kümesi** üzerinde etiket + güven değeri gösterir
 
 > **Kapsam ve gizlilik:** Uygulama yalnızca ders kapsamında, yerel ve gönüllü örneklerle kullanılmalıdır. Hiçbir görüntü ağa gönderilmez; örnekler yalnızca kullanıcının kendi bilgisayarında saklanır
 
